@@ -9,8 +9,7 @@ La primera etapa de esta prática es hacer un registro del mapa para calibrar el
 ### Modelado de la matriz de transformación
 La conversiómn entre las posiciones del robot en el mundo y su representación gráfica requiere una transformación afín con rotación, escalado e inversión de coordenadas debido a la diferencia de estándares entre la robótica y la visión por compuatdor.
 
-Esta re
-lación queda definida por una matriz afín de coordenadas homogéneas:
+Esta relación queda definida por una matriz afín de coordenadas homogéneas:
 
 
 
