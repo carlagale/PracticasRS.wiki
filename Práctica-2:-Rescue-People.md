@@ -24,7 +24,7 @@ Localizar personas extraviadas exige eliminar el azar de la trayectoria. El sist
 - Recorrido continuo: El dron avanza a lo largo de una línea longitudinal, se desplaza lateralmente hacia la siguiente columna y retrocede en sentido opuesto.
 - Velocidad de prospección reducida: Durante el barrido, el dron reduce su velocidad respecto a la fase de tránsito; esto minimiza el desenfoque por movimiento en los fotogramas capturados por la cámara ventral.
 
-<img width="2592" height="1632" alt="Gemini_Generated_Image_x36dmpx36dmpx36d" src="https://github.com/user-attachments/assets/c62a9fc0-4563-4f7a-8b98-d565752118fa" />
+<img width="600" alt="Gemini_Generated_Image_x36dmpx36dmpx36d" src="https://github.com/user-attachments/assets/c62a9fc0-4563-4f7a-8b98-d565752118fa" />
 
 
 ## Detección facial y registro de náufragos
