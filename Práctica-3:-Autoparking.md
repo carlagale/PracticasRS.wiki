@@ -70,7 +70,7 @@ Cuando se detecta el hueco, se registra dónde empieza (tomando como referencia 
 
 Al alcanzar esa posición, calcula el límite de profundidad que no debe sobrepasar dentro del hueco y comienza la maniobra.
 
-# La maniobra
+# Maniobra
 La maniobra se hace marcha atrás a baja velocidad, con el volante girado al máximo en cada tramo, y está pensada como una secuencia de bloqueos de volante, como haría un conductor:
 
 1. Marcha atrás con el volante hacia la derecha. El coche entra en el hueco girando hasta formar un ángulo de entrada de unos 35 grados con la calle. Este paso termina antes si la parte trasera se acerca demasiado a un obstáculo.
