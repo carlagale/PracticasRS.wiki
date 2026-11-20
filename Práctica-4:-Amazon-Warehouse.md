@@ -1,7 +1,7 @@
 ## Introducción
 El objetivo de esta práctica es que un robot móvil autónomos (AMR) se encargue de transportar estanterías, enfrentandose a entornos estrechos, dinámicos y con restricciones cinemáticas exigentes. 
 
-Para resolverlo de forma incremental, hemos dividido el desarrollo en tres grandes fases de complejidad creciente.
+Para resolverlo de forma incremental, se ha dividido el desarrollo en tres grandes fases de complejidad creciente.
 
 ## Calibración del Entorno y Arquitectura Base
 Antes de planificar cualquier ruta, el primer reto crítico fue establecer una correspondencia exacta entre el mundo continuo de simulación en Gazebo (en metros) y la representación matricial del mapa en 2D (en píxeles). El almacén cuenta con unas dimensiones reales de 13,60 metros en el eje X (vertical en el mapa) por 20,62 metros en el eje Y (horizontal en el mapa), con el origen situado en el centro de la imagen. Además, para garantizar un comportamiento ordenado y predecible, estructuramos toda la lógica del robot mediante una máquina de estados finitos que gobierna cada ciclo de transporte:
@@ -53,6 +53,22 @@ Para que el robot sepa en todo momento qué espacio tiene libre, el mapa se actu
 https://github.com/user-attachments/assets/a4e6fd98-5e9b-47da-8b0d-a9a6d7bfd725
 
 ## Vídeo ejecución
-Después de pulir los hiperparámetros, este es el resultado final de mover las esatnterías.
+Después de pulir los hiperparámetros, este es el resultado final de mover las estanterías a las siguientes coordenadas:
+
+```python
+DROPS = [
+    (-1.8, 0.2, VERTICAL),
+    (-1.8, -1.5, VERTICAL),
+    (-1.8, -3.2, VERTICAL),
+    (-1.8, -4.7, VERTICAL),
+    (3.7, 0.5, VERTICAL),
+    (3.7, -1.2, VERTICAL),
+]
+```
+
+
+https://github.com/user-attachments/assets/810f2f96-a37f-4e14-a228-f90ecab7297b
+
+
 
 
