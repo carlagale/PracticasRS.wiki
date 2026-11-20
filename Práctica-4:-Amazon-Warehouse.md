@@ -19,7 +19,9 @@ En esta primera etapa simplificamos el problema asumiendo un robot cuadrado holo
 - Planificación con RRT-Connect: Configuramos OMPL en un espacio vectorial 2D utilizando el algoritmo RRT-Connect, seguido de una etapa de simplificación máxima y suavizado mediante curvas B-Spline para eliminar movimientos erráticos.
 - Controlador Reactivo Proporcional: Para seguir los waypoints generados, implementamos un control basado en error de distancia y orientación (si el error angular supera los 0,6 radianes, el robot pivota sobre sí mismo antes de avanzar) una vez alineado, regula su velocidad.En esta fase inicial validamos el flujo completo de elevación y traslado hacia una zona despejada en (-3.0, 4.0), comprobando cómo al levantar la estantería debíamos borrar su huella circular (radio de 0,6 m) del mapa de obstáculos para permitir que el robot saliera del pasillo sin bloquearse.
 
-[video]
+
+https://github.com/user-attachments/assets/3b097c65-1aab-4aff-b207-b08672ecc719
+
 
 ## Fase B: Geometrías Variables (Ida en Vacío vs. Vuelta Cargado)
 Engordar los obstáculos de manera uniforme funciona bien cuando el robot es simétrico y viaja solo, pero resulta inviable en cuanto carga una estantería mucho más grande que su propio chasis: si engordamos todo el mapa con el tamaño de la estantería, el robot no cabrá por los pasillos cuando vaya vacío.
@@ -31,7 +33,9 @@ Engordar los obstáculos de manera uniforme funciona bien cuando el robot es sim
 1. Trayecto de ida (vacío): El planificador evalúa únicamente la huella compacta del robot, permitiéndole maniobrar con agilidad entre estanterías cercanas.
 2. Trayecto de vuelta (cargado): Al activar la plataforma elevadora, el comprobador de estados cambia dinámicamente a la huella rectangular de la estantería (2,10 m × 1,30 m más un margen de seguridad de 0,05 m), obligando a OMPL a buscar pasillos más anchos y giros más abiertos para no golpear las esquinas con la carga.
 
-[video]
+
+https://github.com/user-attachments/assets/2ce2b86a-ca11-42cb-a96e-d5fdf1bac160
+
 
 ## Fase C: Navegación con Robot Rectangular Ackermann y Traslado de las 6 Estanterías
 En la fase final sustituimos el modelo holonómico por un robot rectangular de 0,72 m × 0,32 m con cinemática tipo Ackermann. Este cambio introduce restricciones no holónomas: el robot no puede girar sobre sí mismo, tiene un radio mínimo de giro de 0,9 metros y necesita realizar maniobras de marcha adelante y marcha atrás para orientarse correctamente.
@@ -45,4 +49,10 @@ En la fase final sustituimos el modelo holonómico por un robot rectangular de 0
 
 Para que el robot sepa en todo momento qué espacio tiene libre, el mapa se actualiza sobre la marcha: en cuanto levanta una estantería, borramos su obstáculo de la matriz; cuando la suelta en su destino, volvemos a pintarla como un bloqueo fijo antes de ir a por la siguiente. Además, añadimos un pequeño margen de exclusión temporal justo al salir de debajo de la estantería recién depositada para que el planificador no detecte una falsa colisión mientras el robot retrocede en línea recta para abandonarla.
 
-[cideo]
+
+https://github.com/user-attachments/assets/a4e6fd98-5e9b-47da-8b0d-a9a6d7bfd725
+
+## Vídeo ejecución
+Después de pulir los hiperparámetros, este es el resultado final de mover las esatnterías.
+
+
