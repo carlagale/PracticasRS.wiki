@@ -42,14 +42,18 @@ Para dar una única respuesta no basta con promediar todas las partículas, porq
 
 Para que el filtro reciba información útil el robot tiene que moverse, así que avanza hacia delante y, cuando el láser detecta un obstáculo a menos de 60 cm, se detiene y gira hacia el lado con más espacio libre.
 
-## Lecciones aprendidas
-
-Lo más costoso no fue el algoritmo sino los detalles alrededor. Los ejes del mapa y del mundo no coincidían, la imagen llegaba con valores entre 0 y 1 en lugar de 0 y 255, la interfaz usaba el peso de cada partícula como su opacidad, así que mis partículas existían pero eran invisibles, y mi primer umbral de "robot perdido" estaba por debajo de lo que sacan las partículas aleatorias, por lo que nunca habría saltado.
 
 ## Ejecución
 
 En el siguiente vídeo se muestra el algoritmo funcionando en el simulador:
 
-> **[Sustituir por el enlace o el vídeo incrustado de la ejecución]**
+
+https://github.com/user-attachments/assets/6364f767-4c42-47df-9bc4-6c662903e982
+
+
 
 En pantalla, la **nube de puntos azul** son las partículas, es decir, las hipótesis de dónde puede estar el robot. Al principio cubren toda la casa y, según el robot se mueve y el láser descarta posibilidades, se concentran en una sola zona. El **robot rojo** es la **pose real** en el simulador, que sirve solo como referencia para comprobar la calidad del algoritmo, ya que el filtro no tiene acceso a ella. El **robot verde** es la **pose estimada** por el algoritmo a partir de las partículas. La localización es correcta cuando la nube azul se cierra alrededor del robot y el verde se superpone al rojo.
+
+## Conclusiones
+
+Lo más costoso no fue el algoritmo sino los detalles alrededor. Los ejes del mapa y del mundo no coincidían, la imagen llegaba con valores entre 0 y 1 en lugar de 0 y 255, la interfaz usaba el peso de cada partícula como su opacidad, así que mis partículas existían pero eran invisibles, y mi primer umbral de "robot perdido" estaba por debajo de lo que sacan las partículas aleatorias, por lo que nunca habría saltado.
