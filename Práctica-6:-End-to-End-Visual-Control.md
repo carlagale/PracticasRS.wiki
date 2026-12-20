@@ -334,7 +334,10 @@ Modelo entrenado en el circuito simple, de principio a fin.
 
 Los vídeos de Montreal, Montmeló y Nürburgring son fragmentos cortos y no vueltas completas. El ordenador no tiene tarjeta gráfica y grabar la pantalla mientras corre la simulación hace que todo vaya muy lento. Por eso los datos de los CSV se registraron sin grabar la pantalla, con la simulación a su rendimiento normal, y son los que deben tomarse como referencia para el tiempo y la desviación. Los vídeos sirven solo para ver el comportamiento visual del coche.
 
-Uploading circuitos.mp4…
+
+https://github.com/user-attachments/assets/5bbe82aa-63f7-45bb-847f-bbef1fd177e3
+
+
 
 ## Limitaciones y posibles mejoras
 
